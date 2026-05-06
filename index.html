@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NeedFlix — Recomendado para vos</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- Progress bar -->
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">Need<span>Flix</span></div>
+  <ul class="nav-links">
+    <li>Inicio</li>
+    <li>Series</li>
+    <li>Películas</li>
+    <li>Novedades</li>
+    <li>Mi Lista</li>
+  </ul>
+  <div class="nav-right">
+    <span style="font-size:1.2rem; cursor:pointer;">🔔</span>
+    <div class="nav-avatar">VOS</div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+
+  <div>
+    <div class="hero-badge">BASADO EN TUS DESEOS</div>
+    <h1 class="hero-title">
+      ACCESO A LA<br>
+      <em>FELICIDAD</em>
+    </h1>
+    <p class="hero-desc">
+      Diseñada exclusivamente para vos. Cada contenido fue elegido por el algoritmo
+      basándose en lo que querés, lo que temés y lo que nunca terminarás de conseguir.
+    </p>
+    <div class="hero-buttons">
+      <button class="btn-primary" onclick="openModal('hero')">▶ &nbsp;Consumir ahora</button>
+      <button class="btn-secondary" onclick="scrollToFinal()">ℹ &nbsp;Más info</button>
+    </div>
+  </div>
+</section>
+
+<div class="content">
+
+  <!-- ROW 1 -->
+  <div class="row">
+    <div class="row-header">
+      <span class="row-title">Para Vos</span>
+      <span class="row-tag">98% MATCH</span>
+    </div>
+    <div class="cards">
+
+      <div class="card c1" onclick="openModal('felicidad24')">
+        <div class="card-bg"></div>
+        <div class="card-text">
+          <div class="card-title">Felicidad en 24hs</div>
+          <div class="card-sub">Acción • Autoayuda</div>
+        </div>
+        <div class="card-match">99% match</div>
+      </div>
+
+      <div class="card c2" onclick="openModal('vidaperfecta')">
+        <div class="card-bg"></div>
+        <div class="card-text">
+          <div class="card-title">Vida Perfecta</div>
+          <div class="card-sub">Drama • Ilusión</div>
+        </div>
+        <div class="card-match">97% match</div>
+      </div>
+
+      <div class="card c3" onclick="openModal('motivacion')">
+        <div class="card-bg"></div>
+        <div class="card-text">
+          <div class="card-title">Motivación Infinita</div>
+          <div class="card-sub">Reality • Consumo</div>
+        </div>
+        <div class="card-match">95% match</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ROW 2 -->
+  <div class="row">
+    <div class="row-header">
+      <span class="row-title">Tendencias</span>
+      <span class="row-tag">VIRAL</span>
+    </div>
+    <div class="cards">
+
+      <div class="card c4" onclick="openModal('cuerpoideal')">
+        <div class="card-bg"></div>
+        <div class="card-text">
+          <div class="card-title">Cuerpo Ideal</div>
+          <div class="card-sub">Fitness • Imagen</div>
+        </div>
+        <div class="card-match">96% match</div>
+      </div>
+
+      <div class="card c5" onclick="openModal('exitorapido')">
+        <div class="card-bg"></div>
+        <div class="card-text">
+          <div class="card-title">Éxito Rápido</div>
+          <div class="card-sub">Thriller • Promesa</div>
+        </div>
+        <div class="card-match">94% match</div>
+      </div>
+
+      <div class="card c6" onclick="openModal('suficiente')">
+        <div class="card-bg"></div>
+        <div class="card-text">
+          <div class="card-title">Cómo ser suficiente</div>
+          <div class="card-sub">Drama • Vacío</div>
+        </div>
+        <div class="card-match">88% match</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ROW 3 -->
+  <div class="row">
+    <div class="row-header">
+      <span class="row-title">Porque viste "Ser Feliz"</span>
+      <span class="row-tag">RECOMENDADO</span>
+    </div>
+    <div class="cards">
+
+      <div class="card c7" onclick="openModal('ansiedad')">
+        <div class="card-bg"></div>
+        <div class="card-text">
+          <div class="card-title">Cómo no sentir ansiedad</div>
+          <div class="card-sub">Documental • Síntoma</div>
+        </div>
+        <div class="card-match">98% match</div>
+      </div>
+
+      <div class="card c8" onclick="openModal('miedo')">
+        <div class="card-bg"></div>
+        <div class="card-text">
+          <div class="card-title">El Miedo a Perderte Algo</div>
+          <div class="card-sub">Thriller • FOMO</div>
+        </div>
+        <div class="card-match">91% match</div>
+      </div>
+
+      <div class="card c9" onclick="openModal('volver')">
+        <div class="card-bg"></div>
+        <div class="card-text">
+          <div class="card-title">Volver a consumir</div>
+          <div class="card-sub">Loop • El ciclo sin fin</div>
+        </div>
+        <div class="card-match">∞ match</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<!-- FINAL SECTION -->
+<section class="final-section" id="finalSection">
+  <div class="final-bg"></div>
+  <div class="final-content">
+    <h2 class="final-title">
+      EL ALGORITMO
+      <span class="big-red">SOS VOS</span>
+    </h2>
+    <p class="final-body">
+      Siempre parece que estás eligiendo.
+
+      Que lo que querés nace de vos,
+      que cada decisión te acerca un poco más
+      a eso que estás buscando.
+
+      La sociedad hipermoderna no te obliga a ser feliz:
+      te empuja a buscar sin parar, a creer que siempre falta algo,
+      que siempre hay una versión mejor esperandote.
+
+      <br><br>
+
+      Y cuando creés que estás por alcanzarla,
+      descubrís que lo único que hiciste fue dar otra vuelta más.
+
+      <strong>El recorrido no termina. Se repite.</strong>
+    </p>
+
+    <div class="phases">
+      <div class="phase-card">
+        <div class="phase-num">01</div>
+        <div class="phase-name">Consumo de masas</div>
+        <div class="phase-desc">El consumo se expande y democratiza el acceso al bienestar material.
+      La felicidad se asocia con tener más: más objetos, más confort,
+      más posibilidades.</div>
+      </div>
+      <div class="phase-card">
+        <div class="phase-num">02</div>
+        <div class="phase-name">Consumo de seducción</div>
+        <div class="phase-desc">El consumo se vuelve seducción.
+      La publicidad, la novedad y el placer estimulan el deseo constante.
+      Ya no se compra solo por necesidad, sino por atracción.</div>
+      </div>
+      <div class="phase-card">
+        <div class="phase-num">03</div>
+        <div class="phase-name">Hiperconsumismo</div>
+        <div class="phase-desc">El consumo se vuelve personal, emocional e inmediato.
+      Se busca construir identidad, experiencias y bienestar subjetivo,
+      en un ciclo constante de deseo y satisfacción breve.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <strong>NeedFlix™</strong> — Una plataforma imaginaria de consumo de emociones<br>
+  Trabajo práctico basado en <em>"La Felicidad Paradójica"</em> de Gilles Lipovetsky<br>
+  <span style="color:rgba(255,255,255,0.2);">Ningún deseo fue dañado en la producción de este contenido</span>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+  <div class="modal" id="modalBox">
+    <div class="modal-hero">
+      <div class="modal-hero-bg" id="modalBg"></div>
+      <div class="modal-hero-overlay"></div>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="modal-hero-title" id="modalTitle"></div>
+    </div>
+    <div class="modal-body">
+      <div class="modal-loop">
+        <div class="loop-step"><div class="dot"></div> Consumís</div>
+        <div class="loop-step"><div class="arrow">→</div> Satisfacción temporal</div>
+        <div class="loop-step"><div class="arrow">→</div> Querés más</div>
+        <div class="loop-step"><div class="arrow">→</div> Volvés a consumir</div>
+      </div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-lipo">
+        <strong>Lipovetsky dice:</strong>
+        <span id="modalLipo"></span>
+      </div>
+      <div class="modal-actions">
+        <button class="btn-modal-play" onclick="closeModal()">▶ Seguir mirando</button>
+        <button class="btn-modal-more" onclick="closeModal()">↩ Volver</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NOTIFICATIONS CONTAINER -->
+<div class="notif-container" id="notifContainer"></div>
+
+<script>
+// ===== MODAL DATA =====
+const modalData = {
+  hero: {
+    title: "ACCESO A LA FELICIDAD",
+    bg: "linear-gradient(135deg, #1a0000, #E50914, #ff6b35)",
+    desc: "Esta pantalla fue diseñada específicamente para vos. Cada fila, cada tarjeta, cada notificación responde a un patrón de deseos que el sistema aprendió. No elegiste estar acá: el ciclo ya empezó mucho antes.",
+    lipo: "La felicidad hipermoderna ya no se presenta como un ideal lejano sino como una promesa inmediata, accesible con un clic, personalizable y renovable infinitamente."
+  },
+  felicidad24: {
+    title: "FELICIDAD EN 24HS",
+    bg: "linear-gradient(135deg, #1a1a2e, #16213e, #e50914)",
+    desc: "La promesa de la felicidad instantánea. En la era del hiperconsumismo, ya no esperamos: exigimos gratificación inmediata. Cada app, cada contenido, cada producto promete resolver en horas lo que antes llevaba toda una vida.",
+    lipo: "La sociedad hipermoderna convierte la felicidad en un objeto de consumo inmediato, eliminando la espera y convirtiendo el deseo en demanda urgente."
+  },
+  motivacion: {
+  title: "MOTIVACIÓN INFINITA",
+  bg: "linear-gradient(135deg, #fc4a1a, #f7b733)",
+  desc: "La industria de la motivación es uno de los negocios más rentables de la era hipermoderna. Libros, podcasts, coaches, cursos: todos prometen la clave definitiva. Terminás uno y ya crees que necesitás el siguiente.",
+  lipo: "El individuo hipermoderno consume felicidad de la misma manera que consume cualquier otro producto: buscando variedad, novedad y la próxima versión mejorada."
+  },
+
+  vidaperfecta: {
+    title: "VIDA PERFECTA",
+    bg: "linear-gradient(135deg, #2d1b69, #11998e, #38ef7d)",
+    desc: "Las redes sociales construyeron la idea de una vida perfecta. Filtramos, editamos y publicamos una versión \"mejorada\" de nosotros mismos, consumiendo al mismo tiempo las versiones \"mejoradas\" de los demás. El resultado: todos sienten que les falta algo.",
+    lipo: "El consumo espectacular genera un horizonte de perfección permanentemente inalcanzable que impulsa nuevas compras, nuevas experiencias, nuevas búsquedas."
+  },
+  ansiedad: {
+    title: "CÓMO NO SENTIR ANSIEDAD",
+    bg: "linear-gradient(135deg, #1a0d2e, #6c3483, #e91e8c)",
+    desc: "La paradoja de Lipovetsky: el sistema que promete felicidad produce ansiedad. La búsqueda de bienestar genera malestar. Buscamos contenido para manejar la ansiedad que nos genera el consumo que hacemos para ser felices.",
+    lipo: "La felicidad paradójica es el resultado de una cultura que eleva la felicidad a imperativo supremo mientras multiplica las fuentes de insatisfacción y angustia."
+  },
+  suficiente: {
+    title: "CÓMO SER SUFICIENTE",
+    bg: "linear-gradient(135deg, #0d1117, #21262d, #58a6ff)",
+    desc: "¿Por qué nadie se siente suficiente? Porque el sistema necesita que no lo seas. Un individuo que se siente completo no consume. La insuficiencia es el motor del mercado emocional.",
+    lipo: "La cultura del rendimiento y la autosuperación crea individuos cronicamente insatisfechos con ellos mismos, siempre en búsqueda de una versión mejorada."
+  },
+  cuerpoideal: {
+    title: "CUERPO IDEAL",
+    bg: "linear-gradient(135deg, #1a1a1a, #4a4a4a, #f5c518)",
+    desc: "El cuerpo se convirtió en el proyecto de consumo más personal. Dietas, rutinas, suplementos, ropa: el mercado construyó la idea del cuerpo ideal y luego nos vendió los productos para alcanzarlo. Pero ese ideal nunca termina de alcanzarse, porque cambia constantemente.",
+    lipo: "El cuerpo hipermoderno es simultáneamente capital a gestionar, identidad a construir y producto a exhibir en el mercado de las apariencias."
+  },
+  exitorapido: {
+    title: "ÉXITO RÁPIDO",
+    bg: "linear-gradient(135deg, #0f2027, #203a43, #2c5364)",
+    desc: "La cultura del éxito inmediato desvalorizó el esfuerzo sostenido. Todo se puede lograr en un fin de semana, en 30 días, con el método correcto. El fracaso ya no es parte del proceso: es una falla de consumo.",
+    lipo: "El tiempo hipermoderno elimina la demora: la gratificación debe ser inmediata, el resultado visible, el cambio instantáneo. La paciencia dejó de ser una virtud."
+  },
+  miedo: {
+    title: "EL MIEDO A PERDERTE ALGO",
+    bg: "linear-gradient(135deg, #fc4a1a, #f7b733)",
+    desc: "FOMO: Fear Of Missing Out, o el miedo a quedarse afuera. La sensación de que siempre hay algo más para ver, consumir o experimentar. En la lógica del hiperconsumo, desconectarse ya no se vive como descanso, sino como la posibilidad de perderse algo importante.",
+    lipo: "La sociedad de consumo crea permanentemente la sensación de que lo mejor está en otro lado, con otro producto, en otra experiencia aún no vivida."
+  },
+  volver: {
+    title: "VOLVER A CONSUMIR",
+    bg: "linear-gradient(135deg, #4a0000, #cc0000)",
+    desc: "Este es el final del contenido. Y también el principio. El loop no tiene salida porque no está diseñado para tenerla. Consumís, obtenés satisfacción temporal, querés más. Eso es el algoritmo. Eso sos vos.",
+    lipo: "La paradoja suprema: la felicidad prometida por el consumo solo puede mantenerse consumiendo más. El sistema se alimenta de su propia promesa incumplida."
+  }
+};
+
+// ===== MODAL FUNCTIONS =====
+function openModal(id) {
+  const data = modalData[id] || modalData.hero;
+  document.getElementById('modalTitle').textContent = data.title;
+  document.getElementById('modalBg').style.background = data.bg;
+  document.getElementById('modalDesc').textContent = data.desc;
+  document.getElementById('modalLipo').textContent = data.lipo;
+  document.getElementById('modalOverlay').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  document.getElementById('modalOverlay').classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+function closeModalOutside(e) {
+  if (e.target === document.getElementById('modalOverlay')) closeModal();
+}
+
+function scrollToFinal() {
+  document.getElementById('finalSection').scrollIntoView({ behavior: 'smooth' });
+}
+
+// ===== NOTIFICATIONS =====
+const notifications = [
+  { icon: "🔔", bg: "#E50914", text: "¡Nuevo para vos!", sub: "Basado en tus últimas emociones" },
+  { icon: "▶", bg: "#1a1a2e", text: "Seguí mirando", sub: "Quedan 47 contenidos sin consumir" },
+  { icon: "⚡", bg: "#f7b733", text: "No te lo pierdas", sub: "Esta oferta de felicidad expira hoy" },
+  { icon: "🔁", bg: "#6c3483", text: "¿Todavía estás ahí?", sub: "El algoritmo te extraña" },
+  { icon: "❤️", bg: "#e91e8c", text: "Top en tendencias", sub: "El 94% de personas como vos lo consumió" },
+  { icon: "🎯", bg: "#11998e", text: "Perfecto para vos", sub: "Elegido especialmente por el algoritmo" },
+  { icon: "💡", bg: "#E50914", text: "¿Sabías que...?", sub: "Podés ser más feliz con el plan Premium" },
+  { icon: "🌀", bg: "#0f2027", text: "Ya casi llegás", sub: "A la felicidad que prometimos. Seguí." },
+];
+
+let notifIndex = 0;
+
+function showNotification() {
+  const container = document.getElementById('notifContainer');
+  const data = notifications[notifIndex % notifications.length];
+  notifIndex++;
+
+  const notif = document.createElement('div');
+  notif.className = 'notif';
+  notif.innerHTML = `
+    <div class="notif-icon" style="background:${data.bg}">${data.icon}</div>
+    <div class="notif-text">
+      <strong>${data.text}</strong>
+      <span>${data.sub}</span>
+    </div>
+  `;
+
+  container.appendChild(notif);
+  requestAnimationFrame(() => requestAnimationFrame(() => notif.classList.add('show')));
+
+  setTimeout(() => {
+    notif.classList.remove('show');
+    setTimeout(() => notif.remove(), 400);
+  }, 4000);
+
+  // max 3 visible
+  const notifs = container.querySelectorAll('.notif');
+  if (notifs.length > 3) notifs[0].remove();
+}
+
+// Show first notif after 2s, then every 4-6s
+setTimeout(() => {
+  showNotification();
+  setInterval(showNotification, Math.random() * 2000 + 4000);
+}, 2000);
+
+// Different interval for variety
+setInterval(() => {
+  if (Math.random() > 0.6) showNotification();
+}, 7000);
+
+// ===== PROGRESS BAR =====
+window.addEventListener('scroll', () => {
+  const scrollTop = window.scrollY;
+  const docHeight = document.body.scrollHeight - window.innerHeight;
+  const progress = (scrollTop / docHeight) * 100;
+  document.getElementById('progressBar').style.width = progress + '%';
+});
+
+// ===== KEYBOARD =====
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeModal();
+});
+
+</script>
+</body>
+</html>
